@@ -1,0 +1,1 @@
+TypeScript, HTML, CSS와 표준 프론트 엔드 프레임워크를 기반으로 [AGENTS.md](AGENTS.md) 에 있는 내용을 구현해야 해. 특히 - https://velog.io/@oneook/프론트엔드-개발자라면-반드시-알아두어야-할-32가지의-UI-요소-번역 이 사이트에있는 32가지 UI가 반드시 포함되어야 하고 기타 12. Reference Site를 참고해서 구현해줘. [UI.md](UI.md) 및 [COLOR.json](COLOR.json) [DESIGN.md](DESIGN.md)를 통해 사이트 내부 컬러, UI 구조, 디자인 원칙을 정확히 지켜서 작성하도록 해 에러가 나지 않도록 개발 단계별로 문법 체크를 하고 최종 완료 후 서버를 띄워줘 
